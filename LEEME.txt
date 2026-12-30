@@ -1,0 +1,9 @@
+MI CLIENTE (Minecraft 1.21.4, Fabric)
+
+Compilar en Windows:
+1. Instala JDK 21 (https://adoptium.net).
+2. Descomprime este zip, abre una terminal en la carpeta y ejecuta:  gradlew.bat build
+3. El mod queda en build\libs\micliente-0.1.0.jar
+
+Instalar: copia ese jar y Fabric API para 1.21.4 en .minecraft\mods.
+Controles: Shift derecho abre el menu, C hace zoom.
